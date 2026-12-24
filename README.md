@@ -8,15 +8,20 @@
 I build secure, automated, and scalable cloud platforms using **AWS, Azure, Kubernetes, Terraform, DevSecOps, and CI/CD**.  
 My focus: **automation · security · high availability · performance · observability** — enabling efficient & safe software delivery.
 
+
+
+
 ---
 
 # 🏆 **Certifications**
+
 
 <p align="left">
   <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-orange?style=for-the-badge&logo=amazonaws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microsoft-Azure%20Administrator%20Associate-blue?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
   <img src="https://img.shields.io/badge/Terraform-Associate-844FBA?style=for-the-badge&logo=terraform&logoColor=white"/>
   <img src="https://img.shields.io/badge/AWS%20DevOps%20Engineer-Professional-orange?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-CKA%20Certified-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
 </p>
 
 🔗 **Credly:** https://www.credly.com/users/karunakar-thatipally/badges  
