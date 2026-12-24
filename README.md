@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e90ff,100:00bfff&height=220&section=header&text=Karunakar%20Thatipally&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=Cloud%20%7C%20DevSecOps%20Engineer&descAlignY=55"/>
 </p>
 
-# Hi, I'm **Karunakar – Cloud / DevSecOps Engineer**
+# Hi, I'm **Karunakar – Cloud/DevSecOps Engineer**
 
 I build secure, automated, and scalable cloud platforms using **AWS, Azure, Kubernetes, Terraform, DevSecOps, and CI/CD**.  
 My focus: **automation · security · high availability · performance · observability** — enabling efficient & safe software delivery.
